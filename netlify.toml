@@ -2,6 +2,9 @@
   publish = "dist/client"
   command = "npm run build && npm run budget"
 
+[build.environment]
+  NODE_VERSION = "24"
+
 [[plugins]]
 package = "@netlify/plugin-lighthouse"
 
