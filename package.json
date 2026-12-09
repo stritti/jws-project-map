@@ -36,7 +36,7 @@
     "flag-icons": "^7.5.0",
     "fuse.js": "^7.5.0",
     "leaflet": "^1.9.4",
-    "leaflet.markercluster": "^1.5.3",
+    "leaflet.markercluster": "^2.0.0",
     "leaflet.path.drag": "^0.0.6",
     "marked": "^18.2.1",
     "pinia": "^4.1.0",
