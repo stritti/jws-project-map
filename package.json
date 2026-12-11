@@ -43,7 +43,7 @@
     "pinia-plugin-persistedstate": "^4.7.1",
     "vike": "^0.4.270",
     "vue": "^3.5.47",
-    "vue-i18n": "^11.4.25",
+    "vue-i18n": "^11.4.26",
     "vue-leaflet-markercluster": "^0.6.1",
     "vue-router": "^5.6.1",
     "vue3-markdown-it": "^1.0.10"
