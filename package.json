@@ -41,7 +41,7 @@
     "marked": "^18.4.1",
     "pinia": "^4.1.0",
     "pinia-plugin-persistedstate": "^4.7.1",
-    "vike": "^0.4.270",
+    "vike": "^0.4.271",
     "vue": "^3.5.47",
     "vue-i18n": "^11.4.26",
     "vue-leaflet-markercluster": "^0.6.1",
