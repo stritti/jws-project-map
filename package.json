@@ -52,7 +52,7 @@
     "@commitlint/cli": "^21.3.0",
     "@commitlint/config-conventional": "^21.3.0",
     "@iconify-json/bi": "^1.2.7",
-    "@lhci/cli": "^0.16.0",
+    "@lhci/cli": "^0.17.0",
     "@modelcontextprotocol/sdk": "^1.31.0",
     "@netlify/plugin-lighthouse": "^6.0.4",
     "@rushstack/eslint-patch": "^1.16.1",
