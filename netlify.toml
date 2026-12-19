@@ -4,6 +4,9 @@
 
 [build.environment]
   NODE_VERSION = "24"
+  BUN_VERSION = "1.5.0"
+  # Reinstall from the lockfile when Netlify restores cached node_modules.
+  BUN_FLAGS = "--frozen-lockfile --force"
 
 [[plugins]]
 package = "@netlify/plugin-lighthouse"
