@@ -39,13 +39,13 @@
     "leaflet.markercluster": "^2.0.0",
     "leaflet.path.drag": "^0.0.6",
     "marked": "^18.4.1",
-    "pinia": "^4.1.0",
+    "pinia": "^4.1.1",
     "pinia-plugin-persistedstate": "^4.7.1",
     "vike": "^0.4.271",
     "vue": "^3.5.47",
-    "vue-i18n": "^11.4.28",
+    "vue-i18n": "^11.5.2",
     "vue-leaflet-markercluster": "^0.6.1",
-    "vue-router": "^5.7.0",
+    "vue-router": "^5.7.5",
     "vue3-markdown-it": "^1.0.10"
   },
   "devDependencies": {
