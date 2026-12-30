@@ -13,7 +13,7 @@
         "baseline-browser-mapping": "^2.11.46",
         "caniuse-lite": "^1.0.30001835",
         "dompurify": "^3.5.2",
-        "flag-icons": "^7.9.0",
+        "flag-icons": "^7.10.0",
         "fuse.js": "^7.5.0",
         "leaflet": "^1.9.4",
         "leaflet.markercluster": "^2.0.0",
@@ -1349,7 +1349,7 @@
 
     "find-up": ["find-up@5.0.0", "", { "dependencies": { "locate-path": "^6.0.0", "path-exists": "^4.0.0" } }, "sha512-78/PXT1wlLLDgTzDs7sjq9hzz0vXD+zn+7wypEe4fXQxCmdmqfGsEPQxmiCSQI3ajFV91bVSsvNtrJRiW6nGng=="],
 
-    "flag-icons": ["flag-icons@7.9.0", "", {}, "sha512-xI+DWCqwN7gDPcy9at1KzCOge0u3hIXKLEGmS81HYX62Vt5UCnIcp79OEWR+Y82ph8qdxags+llZfJPoEOuwRg=="],
+    "flag-icons": ["flag-icons@7.10.0", "", {}, "sha512-U/L79AtPhg4xHqHJT/wdqk/IZ946opcWxmEjH1c6qLuDxKy5ki8MUp13aR0Ue9rRe/t4sqR+wcnzdTrPftJmJg=="],
 
     "flat-cache": ["flat-cache@6.1.23", "", { "dependencies": { "cacheable": "^2.5.0", "flatted": "^3.4.2", "hookified": "^1.15.0" } }, "sha512-f++BY9pTk+983xK1FLzlLpmM0i0z+jHmx3QESGkURMXujQZz1k5wzwX6hjnQ8goaD0B+sYnDK1yZ6MTyZfUaqA=="],
 
