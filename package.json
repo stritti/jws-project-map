@@ -86,7 +86,7 @@
     "sharp": "^0.35.6",
     "tailwindcss": "^4.3.5",
     "typescript": "~6.0.3",
-    "typescript-eslint": "^8.77.0",
+    "typescript-eslint": "^8.79.0",
     "unplugin-icons": "^24.0.1",
     "unplugin-vue-components": "^32.1.0",
     "vite": "^8.4.6",
